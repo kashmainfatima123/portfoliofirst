@@ -5,21 +5,17 @@
 }
 
 body {
-    /* background-color: #1F020C; real color */
+    
     background-color: #290210;
-    /* background-color: #3A2418; */
-    /* background-image: url(https://videos.magichour.ai/cmw4weldc00fweb018r04gibx/output-1.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=web-service%40magic-hour-385504.iam.gserviceaccount.com%2F20261106%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261106T113553Z&X-Goog-Expires=43200&X-Goog-SignedHeaders=host&X-Goog-Signature=26da8b4dd4cfaba9f577e3acb5ada846c0b1b95d3cc08049637ec04cabdb634ecbacbbd9c689224cc8e597d7d4322a96967a4951295cd2f1466a2df5a65f67c63bad8ad04bd59faed22c5d2709acf58d9985fab9d218e084c1179a8ac9c10f13e9d4a2ec3aaf2800072a1d3bdd64ec5d623f9a3cd2a8376b2e775df41ad2626e3e5e48ab19731501c2831608dd4d93424fb5eb84d8218205695fd5c25791546b18a93a8e4d7e06ddc3211cf8aea285e9063541a38631173766d63add9b92769ad3b1cbcf673ac114d3887fda9353533bea80481334b1f7d7dc0de6fd0c676e07ccac96cbee71c27b69dfaa23854cc734f310685a5cf06b6906bc16229f603dc0); */
+    
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
-    /* background-color: #2b1509; */
-    */
+  
+
 }
 
-body {
-    cursor: url(myBall.cur), auto;
-}
 
 
 
@@ -516,7 +512,7 @@ body {
 }
 
 .gallery {
-    margin margin-left: 150px;
+     margin-left: 150px;
     display: flex;
     width: 40%;
     height: 450px;
@@ -552,11 +548,7 @@ body {
     white-space: nowrap;
 }
 
-/ .magnetic-gallery {
-    /* background-color: #6b26384f;
- border: 3px solid #C2A691;
- border-radius: 50px; */
-}
+
 
 
 .gallery-panel {
